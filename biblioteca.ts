@@ -1,3 +1,10 @@
+// Eduardo Fernando de Almeida Loschi RA: 2509964
+// João Vitor Quirino Ramos RA: 2526428
+// Enzo Tavares Andutta de Souza RA: 2500507
+// Miguel henrique Oliveira RA: 2501000
+// Andre Almeida de Oliveira RA: 2501296
+
+// Sistema de emprestimo de livros (biblioteca)
 
 import * as fs from "fs";
 import * as path from "path";
@@ -201,3 +208,4 @@ async function menu() {
 }
 
 menu();
+
